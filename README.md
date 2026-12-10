@@ -1,4 +1,4 @@
-## Everything around Credit Rik Analytics
+## Credit Rik Analytics
 
 # References
 | Project | Description |
